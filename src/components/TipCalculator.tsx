@@ -21,7 +21,6 @@ export function TipCalculator() {
   return (
     <div className="bg-white rounded-xl p-8 max-w-md w-full shadow-lg">
       <h1 className="text-2xl font-bold text-center mb-6">Tipskalkylator</h1>
-
       <div className="mb-4">
         <label htmlFor="amount" className="block text-sm font-medium text-gray-600 mb-1">
           Belopp (kr)
